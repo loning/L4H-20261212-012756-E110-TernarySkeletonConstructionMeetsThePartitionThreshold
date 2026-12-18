@@ -1,0 +1,9 @@
+valid(with 0) |T|=3 count=3
+valid(with 0) |T|=4 count=12
+valid(with 0) |T|=5 count=30
+valid(with 0) |T|=6 count=8
+S=3 S+p(H)=9 count=3
+S=4 S+p(H)=9 count=12
+S=5 S+p(H)=9 count=30
+S=6 S+p(H)=9 count=8
+j=3 smax=27 states=132 filtered=0 hard=0 undecided=0 breakers=0

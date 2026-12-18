@@ -1,0 +1,9 @@
+valid(with 0) |T|=3 count=5
+valid(with 0) |T|=4 count=40
+valid(with 0) |T|=5 count=300
+valid(with 0) |T|=6 count=1760
+valid(with 0) |T|=7 count=6160
+valid(with 0) |T|=8 count=6720
+valid(with 0) |T|=9 count=8680
+valid(with 0) |T|=10 count=2320
+j=5 smax=14 states=122068 filtered=0 hard=0 undecided=0 breakers=0

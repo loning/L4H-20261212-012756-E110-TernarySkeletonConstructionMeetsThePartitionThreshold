@@ -1,0 +1,5 @@
+valid(with 0) |T|=3 count=2
+valid(with 0) |T|=4 count=4
+S=3 S+p(H)=5 count=2
+S=4 S+p(H)=5 count=4
+j=2 smax=27 states=14 filtered=0 hard=0 undecided=0 breakers=0
